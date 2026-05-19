@@ -1,16 +1,17 @@
-## Hi there 👋
+## Quinlan Jager
 
-<!--
-**quinlanjager/quinlanjager** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior software engineer wrangling AI agents in fintech. Mill Bay, BC.
 
-Here are some ideas to get you started:
+### Tinkering with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🪺 **[Birdhouse](https://birdhouselabs.ai/)** — multi-agent dev environment. Watch agents argue, ship code.
+- 💡 **[Luxo](https://github.com/quinlanjager/luxo)** — Easily test code in your git worktrees 
+- 📋 **[Fine](https://fine.jager.software/)** — project management CLI built for agents. Works great with ralphy.
+
+### Stack of choice
+
+Elixir/Phoenix · Python/FastAPI · TypeScript/Next.js · PostgreSQL · LangChain · Pi · Claude Code
+
+### Say hi
+
+quinlan@jager.software
