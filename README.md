@@ -11,7 +11,3 @@ Senior software engineer wrangling AI agents in fintech. Mill Bay, BC.
 ### Stack of choice
 
 Elixir/Phoenix · Python/FastAPI · TypeScript/Next.js · PostgreSQL · LangChain · Pi · Claude Code
-
-### Say hi
-
-quinlan@jager.software
